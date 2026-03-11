@@ -6,7 +6,7 @@ This project performs **Exploratory Data Analysis (EDA)** on an e-commerce datas
 
 The goal is to understand customer behavior, sales trends, and product performance by analyzing raw transactional data. Insights from this analysis can guide business decisions, optimize revenue, and improve inventory management.
 
-##📁  Dataset Overview
+## 📁  Dataset Overview
 The dataset used is `ecommerce_data.csv` containing transactional e-commerce records.  
 Key columns include:
 - `InvoiceNo` – Invoice number
