@@ -42,7 +42,9 @@ To set up the project database and table, follow these steps:
 ```
 
 ###  Data Import
-Import CSV into the ECommerce_data table using SQL Client, such as MySQL Workbench from Kaggle datasets.
+Import CSV into the ECommerce_data table using SQL Client, such as MySQL Workbench from Kaggle datasets. Due to large file size, the dataset is not included in this repository.
+
+Download here: https://www.kaggle.com/datasets/carrie1/ecommerce-data
 
 ### 🔍 Data Exploration
 After importing the data into the SQL table, we performed exploratory data analysis (EDA) to understand the structure and quality of the dataset. The main steps included:
